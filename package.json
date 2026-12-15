@@ -1,0 +1,52 @@
+{
+  "name": "spiro-server",
+  "version": "1.0.0",
+  "description": "Open-source game backend server built with Express, TypeScript, PostgreSQL, and Redis",
+  "license": "AGPL-3.0-or-later",
+  "engines": {
+    "node": ">=22.11.x"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "tsc --noEmit && npx vite-node src/Server.ts",
+    "dev:watch": "nodemon --exec 'npm run dev' --ext ts --watch src",
+    "build": "tsc && tsc-alias",
+    "test": "vitest --disable-console-intercept",
+    "test:unit": "vitest --config ./vitest.unit.config.ts --disable-console-intercept",
+    "test:integration": "vitest --config ./vitest.integration.config.ts --disable-console-intercept",
+    "balance:set": "npx vite-node scripts/set-balance.ts",
+    "balance:view": "npx vite-node scripts/view-balance.ts"
+  },
+  "dependencies": {
+    "@google-cloud/pubsub": "^5.3.1",
+    "@types/raw-body": "^2.1.4",
+    "dotenv": "^16.4.5",
+    "envalid": "^8.0.0",
+    "express": "^4.18.2",
+    "express-async-errors": "^3.1.1",
+    "fluent-logger": "^3.4.1",
+    "google-auth-library": "^10.6.2",
+    "helmet": "^8.0.0",
+    "jose": "^6.2.3",
+    "neverthrow": "^8.2.0",
+    "pg": "^8.12.0",
+    "raw-body": "^3.0.0",
+    "redis": "^4.7.0",
+    "toad-scheduler": "^3.0.1",
+    "uuidv7": "^1.1.0",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node21": "^21.0.3",
+    "@types/express": "^4.17.14",
+    "@types/pg": "^8.11.2",
+    "@types/uuid": "^10.0.0",
+    "@types/validator": "^13.15.3",
+    "nodemon": "^3.1.10",
+    "tsc-alias": "^1.8.10",
+    "tsx": "^4.11.0",
+    "typescript": "^5.4.2",
+    "vitest": "^3.0.6"
+  }
+}

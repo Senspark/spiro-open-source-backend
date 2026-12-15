@@ -1,0 +1,26 @@
+# Default owner for everything in the repository
+* @sang-senspark
+
+# CI/CD, security, and licensing
+/.github/ @sang-senspark
+/SECURITY.md @sang-senspark
+/LICENSE @sang-senspark
+
+# Database schema, Docker, and dependencies
+/sql/ @sang-senspark
+/docker/ @sang-senspark
+/Dockerfile @sang-senspark
+/compose.yaml @sang-senspark
+/package.json @sang-senspark
+/package-lock.json @sang-senspark
+
+# Server entry point, auth/HMAC middlewares, and env config
+/src/Server.ts @sang-senspark
+/src/middlewares/ @sang-senspark
+/src/services/EnvConfig.ts @sang-senspark
+/src/services/ServicesInitializer.ts @sang-senspark
+
+# IAP services
+/src/services/impl/AndroidIapService.ts @sang-senspark
+/src/services/impl/IosIapService.ts @sang-senspark
+/src/services/impl/IosStoreKitService.ts @sang-senspark
